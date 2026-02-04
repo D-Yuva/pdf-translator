@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+pymupdf
+reportlab
+google-generativeai
+python-dotenv
+chromadb
+sentence-transformers
